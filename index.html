@@ -356,6 +356,10 @@ img,svg{max-width:100%;display:block}
 .btn.dark{background:var(--ink);color:var(--bg)}
 .btn.line{border-color:var(--line);color:var(--ink)}
 .btn.line-light{border-color:rgba(255,255,255,.3);color:var(--on-dark)}
+.btn.wa{background:#25D366;color:#07351c}
+.btn svg{width:19px;height:19px;flex:none}
+.kv a.wa-link{display:inline-flex;align-items:center;gap:7px}
+.kv a.wa-link svg{width:16px;height:16px;flex:none;color:#25D366}
 
 /* nav */
 .top{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;padding-block:14px}
@@ -653,6 +657,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
       <p class="lead" data-i18n="hero.lead">Maximus Haven es el refugio que construimos con el nombre de Maximus. Sisig crujiente, lomi para compartir y el halo-halo del que habla todo Madrid — hecho como en casa, servido con cariño.</p>
       <div class="ctas">
         <a class="btn gold" href="tel:+34602586955" data-i18n="cta.call">Llamar · 602 586 955</a>
+        <a class="btn wa" href="https://wa.me/34602586955?text=Hola%2C%20me%20gustar%C3%ADa%20reservar%20una%20mesa%20en%20Maximus%20Haven." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 18.15h-.01a8.23 8.23 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.25-8.23 2.2 0 4.27.86 5.83 2.42a8.19 8.19 0 0 1 2.41 5.82c0 4.54-3.7 8.23-8.24 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.15.16-.29.18-.54.06-.25-.13-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.5.11-.11.25-.29.37-.44.13-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43h-.47c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.47-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.14-1.18-.06-.11-.22-.17-.47-.29Z"/></svg><span data-i18n="cta.wa">WhatsApp</span></a>
         <a class="btn line" href="#menu" data-i18n="cta.menu">Ver la carta</a>
       </div>
       <div class="proof">
@@ -923,7 +928,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
           <h3 data-i18n="contact.card">Reservas y pedidos</h3>
           <dl class="kv">
             <dt data-i18n="contact.phone">Teléfono</dt><dd><a href="tel:+34910426268">910 42 62 68</a></dd>
-            <dt data-i18n="contact.mobile">Móvil / WhatsApp</dt><dd><a href="https://wa.me/34602586955" target="_blank" rel="noopener">602 586 955</a></dd>
+            <dt data-i18n="contact.mobile">Móvil / WhatsApp</dt><dd><a class="wa-link" href="https://wa.me/34602586955?text=Hola%2C%20me%20gustar%C3%ADa%20reservar%20una%20mesa%20en%20Maximus%20Haven." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 18.15h-.01a8.23 8.23 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.25-8.23 2.2 0 4.27.86 5.83 2.42a8.19 8.19 0 0 1 2.41 5.82c0 4.54-3.7 8.23-8.24 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.15.16-.29.18-.54.06-.25-.13-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.5.11-.11.25-.29.37-.44.13-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43h-.47c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.47-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.14-1.18-.06-.11-.22-.17-.47-.29Z"/></svg>602 586 955</a></dd>
             <dt data-i18n="contact.address">Dirección</dt><dd>C/ Marqués de Cortina, 2 · 28020 Madrid</dd>
             <dt data-i18n="contact.metro">Metro</dt><dd data-i18n="contact.metro.v">Estación de Valdeacederas (Línea 1)</dd>
             <dt data-i18n="contact.delivery">A domicilio</dt><dd><a href="https://glovoapp.com/es/es/madrid/" target="_blank" rel="noopener">Glovo</a></dd>
@@ -962,7 +967,7 @@ const I18N = {
     "hero.eyebrow":"Family restaurant & café · Tetuán, Madrid",
     "hero.title":"Filipino home cooking, <em>in memory of our son</em>",
     "hero.lead":"Maximus Haven is the haven we built in Maximus's name. Crispy sisig, lomi made for sharing and the halo-halo all of Madrid talks about — cooked like home, served with heart.",
-    "cta.call":"Call · 602 586 955","cta.menu":"See the menu",
+    "cta.call":"Call · 602 586 955","cta.wa":"WhatsApp","cta.menu":"See the menu",
     "proof.google":"512 Google reviews","proof.fb":"recommend on Facebook","proof.price":"per person",
         "hours.title":"Hours","hours.note":"Temporary hours","days.montue":"Mon–Tue","days.wed":"Wed","days.thufri":"Thu–Fri","days.sat":"Sat","days.sun":"Sun","hours.closed":"Closed","hours.metro":"Metro Estación de Valdeacederas (L1)",
     "ded.eyebrow":"In memory of",
@@ -1026,7 +1031,7 @@ const I18N = {
     "hero.eyebrow":"Family restaurant & cafetería · Tetuán, Madrid",
     "hero.title":"Lutong-bahay na Pinoy, <em>sa alaala ng aming anak</em>",
     "hero.lead":"Ang Maximus Haven ay ang kanlungang itinayo namin sa pangalan ni Maximus. Malutong na sisig, lomi na pang-share, at ang halo-halo na pinag-uusapan ng buong Madrid — lutong-bahay, hinain nang may puso.",
-    "cta.call":"Tumawag · 602 586 955","cta.menu":"Tingnan ang menu",
+    "cta.call":"Tumawag · 602 586 955","cta.wa":"WhatsApp","cta.menu":"Tingnan ang menu",
     "proof.google":"512 review sa Google","proof.fb":"nagrerekomenda sa Facebook","proof.price":"kada tao",
         "hours.title":"Oras","hours.note":"Pansamantalang oras","days.montue":"Lun–Mar","days.wed":"Miy","days.thufri":"Huw–Biy","days.sat":"Sab","days.sun":"Lin","hours.closed":"Sarado","hours.metro":"Metro Estación de Valdeacederas (L1)",
     "ded.eyebrow":"Sa alaala ni",
