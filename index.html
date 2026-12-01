@@ -113,23 +113,28 @@
         "hasMenuItem": [
           {
             "@type": "MenuItem",
-            "name": "Kikiam"
+            "name": "Kikiam",
+            "description": "6 unidades."
           },
           {
             "@type": "MenuItem",
-            "name": "Fishball"
+            "name": "Fishball",
+            "description": "7 unidades."
           },
           {
             "@type": "MenuItem",
-            "name": "Siomai"
+            "name": "Siomai",
+            "description": "7 unidades."
           },
           {
             "@type": "MenuItem",
-            "name": "Squidroll"
+            "name": "Squidroll",
+            "description": "7 unidades."
           },
           {
             "@type": "MenuItem",
-            "name": "Kwekkwek"
+            "name": "Kwekkwek",
+            "description": "8 unidades."
           },
           {
             "@type": "MenuItem",
@@ -205,8 +210,13 @@
           },
           {
             "@type": "MenuItem",
-            "name": "Tocilog",
-            "description": "Tocino dulce con arroz frito, huevo frito y cebolla encurtida."
+            "name": "Tocino",
+            "description": "Cerdo curado dulce con arroz frito, huevo frito y cebolla encurtida."
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Porksilog",
+            "description": "Panceta marinada con arroz frito, huevo frito y cebolla encurtida."
           },
           {
             "@type": "MenuItem",
@@ -220,17 +230,12 @@
           },
           {
             "@type": "MenuItem",
-            "name": "Porksilog",
-            "description": "Panceta marinada con arroz frito, huevo frito y cebolla encurtida."
-          },
-          {
-            "@type": "MenuItem",
             "name": "Goto Batangas con arroz",
             "description": "Guiso batangueño en caldo espeso con ajo frito y guindilla verde."
           },
           {
             "@type": "MenuItem",
-            "name": "Arroz con curry y cerdo empanado"
+            "name": "Arroz con curry y pollo empanado"
           },
           {
             "@type": "MenuItem",
@@ -261,7 +266,7 @@
           {
             "@type": "MenuItem",
             "name": "Halo-halo",
-            "description": "Hielo picado, leche, judías dulces, frutas, leche flan y helado de ube."
+            "description": "Hielo picado, leche, judías dulces, frutas, leche flan y helado de ube. Consulta disponibilidad."
           },
           {
             "@type": "MenuItem",
@@ -279,19 +284,55 @@
           },
           {
             "@type": "MenuItem",
+            "name": "Agua con gas"
+          },
+          {
+            "@type": "MenuItem",
             "name": "Refrescos"
           },
           {
             "@type": "MenuItem",
-            "name": "Cerveza"
+            "name": "Tercio Mahou / Estrella"
           },
           {
             "@type": "MenuItem",
-            "name": "Vino"
+            "name": "Tercio Red Horse"
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Tercio sin gluten"
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Caña"
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Doble o doble con limón"
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Jarra"
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Tinto de verano"
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Copa de vino (blanco, Rioja, Ribera)"
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Botella de vino"
           },
           {
             "@type": "MenuItem",
             "name": "Vermut"
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Licor con hielo"
           },
           {
             "@type": "MenuItem",
@@ -804,7 +845,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
           <figcaption><strong>Kwek-kwek</strong><span data-i18n="gal.kwekkwek">Entrante</span></figcaption>
         </figure></li>
         <li class="shot"><figure>
-          <picture><source srcset="img/curry.webp" type="image/webp"><img width="850" height="900" src="img/curry.jpg" alt="Arroz con curry y cerdo empanado" loading="lazy"></picture>
+          <picture><source srcset="img/curry.webp" type="image/webp"><img width="850" height="900" src="img/curry.jpg" alt="Arroz con curry y pollo empanado" loading="lazy"></picture>
           <figcaption><strong>Arroz con curry</strong><span data-i18n="gal.curry">Combinado</span></figcaption>
         </figure></li>
         <li class="shot"><figure>
@@ -835,11 +876,11 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
         <div class="carta-col">
           <h3 data-i18n="carta.entrantes">Entrantes y raciones</h3>
           <ul class="carta-list">
-          <li>Kikiam</li>
-          <li>Fishball</li>
-          <li>Siomai</li>
-          <li>Squidroll</li>
-          <li>Kwekkwek</li>
+          <li>Kikiam <i>· 6 uds.</i></li>
+          <li>Fishball <i>· 7 uds.</i></li>
+          <li>Siomai <i>· 7 uds.</i></li>
+          <li>Squidroll <i>· 7 uds.</i></li>
+          <li>Kwekkwek <i>· 8 uds.</i></li>
           <li>Bits de langostino</li>
           <li>Oreja de cerdo</li>
           <li>Alitas de pollo BBQ</li>
@@ -856,7 +897,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
           <li>Helado (2 bolas)</li>
           <li>Lecheflan</li>
           <li>Chocobom</li>
-          <li>Halo-halo</li>
+          <li>Halo-halo <i data-i18n="carta.halo.avail">· consulta disponibilidad</i></li>
           <li>Kakanin pinoy</li>
           </ul>
         </div>
@@ -872,17 +913,33 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
           <p class="silog"><b>SILOGS</b> <span data-i18n="carta.silogs">· con arroz frito, huevo frito y cebolla encurtida</span></p>
           <ul class="carta-list">
           <li>Tapsilog <i>· res marinada</i></li>
-          <li>Tocilog <i>· tocino dulce</i></li>
+          <li>Tocino <i>· cerdo curado dulce</i></li>
+          <li>Porksilog <i>· panceta marinada</i></li>
           <li>Longsilog <i>· salchicha dulce</i></li>
           <li>Daingsilog <i>· pescado marinado</i></li>
-          <li>Porksilog <i>· panceta marinada</i></li>
           <li>Goto Batangas con arroz</li>
-          <li>Arroz con curry y cerdo empanado</li>
+          <li>Arroz con curry y pollo empanado</li>
           <li>Arroz con bikol express</li>
           <li>Arroz con lechon kawali</li>
           </ul>
           <h3 data-i18n="carta.bebidas">Bebidas</h3>
-          <p class="carta-note" data-i18n="carta.bebidas.p">Agua, refrescos, cañas, tercios y jarras, tinto de verano, vinos por copa, vermut, licores y combinados.</p>
+          <ul class="carta-list">
+          <li>Agua</li>
+          <li>Agua con gas</li>
+          <li>Refrescos</li>
+          <li>Tercio Mahou / Estrella</li>
+          <li>Tercio Red Horse</li>
+          <li>Tercio sin gluten</li>
+          <li>Caña</li>
+          <li>Doble o doble con limón</li>
+          <li>Jarra</li>
+          <li>Tinto de verano</li>
+          <li>Copa de vino <i>· blanco, Rioja, Ribera</i></li>
+          <li>Botella de vino</li>
+          <li>Vermut</li>
+          <li>Licor con hielo</li>
+          <li>Combinados</li>
+          </ul>
         </div>
       </div>
 
@@ -1012,7 +1069,7 @@ const I18N = {
     "carta.combinados.note":"Drink included.",
     "carta.silogs":"· with fried rice, fried egg and pickled onion",
     "carta.bebidas":"Drinks",
-    "carta.bebidas.p":"Water, soft drinks, draught and bottled beer, tinto de verano, wine by the glass, vermouth, spirits and mixed drinks.",
+    "carta.halo.avail":"· ask if available",
     "carta.allergens":"Please ask your server about intolerances and allergens.",
     "carta.foot":"The menu may vary. Call us to check what is available and for prices, or to book groups of 30–35 in the mornings, Monday to Saturday.",
     "cui.eyebrow":"Filipino food in Madrid",
@@ -1076,7 +1133,7 @@ const I18N = {
     "carta.combinados.note":"May kasamang inumin.",
     "carta.silogs":"· may sinangag, pritong itlog at atsarang sibuyas",
     "carta.bebidas":"Inumin",
-    "carta.bebidas.p":"Tubig, softdrinks, draft at bottled beer, tinto de verano, alak sa baso, vermut, alak at mga halo.",
+    "carta.halo.avail":"· magtanong kung mayroon",
     "carta.allergens":"Magtanong po sa waitress tungkol sa allergy at intolerance.",
     "carta.foot":"Maaaring magbago ang menu. Tumawag para malaman ang available at presyo, o para mag-book ng grupo na 30–35 tuwing umaga, Lunes hanggang Sabado.",
     "cui.eyebrow":"Pagkaing Pilipino sa Madrid",
